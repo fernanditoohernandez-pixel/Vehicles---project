@@ -74,3 +74,5 @@ if build_scatter:
         opacity=0.5
     )
     st.plotly_chart(fig_scatter, use_container_width=True)
+
+print (" Para visualizar REDME https://github.com/fernanditoohernandez-pixel/Vehicles---project.gi")
