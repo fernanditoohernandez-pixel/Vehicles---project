@@ -17,6 +17,3 @@ La aplicación web proporciona las siguientes herramientas interactivas para el 
 ```bash
 git clone <https://github.com/fernanditoohernandez-pixel/Vehicles---project.git>
 cd vehicles_project
-
-## Puedes ver la aplicación desplegada y funcionando en el siguiente enlace:
-[Visitar aplicación en Render](https://github.com/fernanditoohernandez-pixel/Vehicles---project.git)

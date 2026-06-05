@@ -75,4 +75,5 @@ if build_scatter:
     )
     st.plotly_chart(fig_scatter, use_container_width=True)
 
-print (" Para visualizar REDME https://github.com/fernanditoohernandez-pixel/Vehicles---project.gi")
+st.write("Repositorio GitHub:")
+st.write("https://github.com/fernanditoohernandez-pixel/Vehicles---project")
