@@ -11,10 +11,12 @@ La aplicación web proporciona las siguientes herramientas interactivas para el 
 * **Histograma Interactivo (Casilla de Verificación):** Permite visualizar la distribución del kilometraje (odómetro) de los vehículos expuestos. Ayuda a identificar visualmente las tendencias de uso en el mercado y el impacto de la imputación de datos nulos mediante la mediana.
 * **Gráfico de Dispersión (Casilla de Verificación):** Permite analizar la relación directa entre el precio del coche y su kilometraje. Es ideal para observar de forma gráfica el comportamiento de la devaluación automotriz e identificar valores atípicos (*outliers*) de alto costo.
 
+* Podrán encontrar la aplicación en: 
+https://vehicles-project-djj3.onrender.com/
+
 ## Requisitos e Instalación
 
 ### 1. Clonar el repositorio
 ```bash
 git clone <https://github.com/fernanditoohernandez-pixel/Vehicles---project.git>
-https://vehicles-project-djj3.onrender.com/
 cd vehicles_project
