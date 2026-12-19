@@ -1,22 +1,29 @@
-# Vehicles---project
-# Data App: Cuadro de Mandos de Anuncios de Vehículos 🚗
+# Vehicles---project — Cuadro de Mandos de Anuncios de Vehículos
 
-Este proyecto consiste en el desarrollo de una aplicación web interactiva que sirve como cuadro de mandos para explorar y analizar un conjunto de datos reales sobre anuncios de venta de coches en EE.UU. (`vehicles_us.csv`). 
+Aplicación web interactiva construida con **Streamlit** y **Plotly Express** para explorar anuncios de venta de vehículos en EE. UU. mediante filtros visuales, detección de valores atípicos y revisión del impacto de la limpieza de datos.
 
-La aplicación fue construida utilizando **Python**, **Streamlit** para la interfaz web y **Plotly Express** para la generación de gráficos dinámicos e interactivos.
+🔗 **Demo en vivo:** https://vehicles-project-djj3.onrender.com/ *(la primera carga puede tardar unos segundos si la instancia estaba inactiva)*
 
-## Funcionalidades de la Aplicación
-La aplicación web proporciona las siguientes herramientas interactivas para el usuario:
-* **Vista Previa de Datos:** Muestra las primeras filas del conjunto de datos limpio para entender su estructura de inmediato.
-* **Histograma Interactivo (Casilla de Verificación):** Permite visualizar la distribución del kilometraje (odómetro) de los vehículos expuestos. Ayuda a identificar visualmente las tendencias de uso en el mercado y el impacto de la imputación de datos nulos mediante la mediana.
-* **Gráfico de Dispersión (Casilla de Verificación):** Permite analizar la relación directa entre el precio del coche y su kilometraje. Es ideal para observar de forma gráfica el comportamiento de la devaluación automotriz e identificar valores atípicos (*outliers*) de alto costo.
+## Funcionalidades
+- **Vista previa de datos:** inspección rápida del esquema y registros tras la limpieza.
+- **Histograma interactivo (casilla):** distribución del kilometraje (odómetro) para detectar tendencias de uso y el efecto de imputar nulos con la mediana.
+- **Gráfico de dispersión (casilla):** relación precio vs. kilometraje para observar depreciación y localizar valores atípicos de alto costo.
 
-* Podrán encontrar la aplicación en: 
-https://vehicles-project-djj3.onrender.com/
+## Metodología y preparación de datos
+- Limpieza de tipos, tratamiento de valores faltantes y revisión de rangos extremos en el conjunto de anuncios (`vehicles_us.csv`).
+- Generación de gráficos interactivos desacoplados de la exploración estática para facilitar revisiones rápidas sin código.
 
-## Requisitos e Instalación
+## Capturas
+- `assets/preview.png` — Vista general y controles.
+- `assets/histogram.png` — Distribución de odómetro.
+- `assets/scatter.png` — Precio frente a kilometraje.
 
-### 1. Clonar el repositorio
+## Stack
+`Python` · `pandas` · `Streamlit` · `Plotly Express` · `Git` · `GitHub` · `Render`
+
+## Instalación y ejecución local
 ```bash
-git clone <https://github.com/fernanditoohernandez-pixel/Vehicles---project.git>
-cd vehicles_project
+git clone [https://github.com/fernanditoohernandez-pixel/Vehicles---project.git](https://github.com/fernanditoohernandez-pixel/Vehicles---project.git)
+cd Vehicles---project
+pip install -r requirements.txt
+streamlit run app.py
